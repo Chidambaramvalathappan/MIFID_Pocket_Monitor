@@ -356,10 +356,10 @@ public class MainActivity extends Activity {
         DiagnosticItem dataUl = repository.findItem("DATA", "Cellular UL");
         String dlStr = (dataDl != null && dataDl.getValue() != null) ? dataDl.getValue() : "N/A";
         String ulStr = (dataUl != null && dataUl.getValue() != null) ? dataUl.getValue() : "N/A";
-        // E.g. "DL 4.3MB  UL 155MB" or "DL 0 B  UL 0 B"
-        dlStr = dlStr.replace(" ", "");
-        ulStr = ulStr.replace(" ", "");
-        tvBoxDataTraffic.setText("DL " + dlStr + "  UL " + ulStr);
+        // Compact format for 128x128 screen: "D:4.3M U:155M" prevents clipping upload counter
+        String dlCompact = formatCompactTraffic(dlStr);
+        String ulCompact = formatCompactTraffic(ulStr);
+        tvBoxDataTraffic.setText("D:" + dlCompact + " U:" + ulCompact);
 
         // Category D: BATTERY
         DiagnosticItem batLevel = repository.findItem("BATTERY", "Level");
@@ -548,6 +548,16 @@ public class MainActivity extends Activity {
         tvSysLine7.setText("ICC: " + iccidStr);
 
         Log.i(TAG_UI, "Screen4_System: ram=" + ramStr + " cpu=" + cpuDetail);
+    }
+
+    private static String formatCompactTraffic(String val) {
+        if (val == null || val.trim().isEmpty() || "N/A".equalsIgnoreCase(val.trim())) {
+            return "N/A";
+        }
+        String s = val.replace(" ", "");
+        // Compact units: MB -> M, KB -> K, GB -> G, B -> B
+        s = s.replace("GB", "G").replace("MB", "M").replace("KB", "K");
+        return s;
     }
 
     private static String getSystemProperty(String key) {

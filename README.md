@@ -74,6 +74,12 @@ The dashboard continuously cycles through four focused diagnostic screens design
 
 ## 🛠️ Build & Installation
 
+### Factory Reset & Restoration (2026-11-26)
+- **Device State:** Factory reset on 2026-11-26.
+- **Platform Verified:** Android 4.4.4 KitKat (API 19), 32-bit ARM `armeabi-v7a`, Qualcomm MSM8916, 128×128 display.
+- **App Status:** Reinstalled `com.valathi.mifid.pocketmonitor`, configured as persistent default Home Launcher.
+- **Boot Persistence:** Confirmed across reboots; launches directly as primary home activity.
+
 ### Prerequisites
 - JDK 17 or compatible Java runtime
 - Android SDK with Platform Tools and API 19 (KitKat) platform installed
@@ -120,3 +126,24 @@ adb -s c313b0ea shell am start -n com.valathi.mifid.pocketmonitor/.MainActivity
 ## 📄 License
 
 Developed by **Chidambaramvalathappan**. All rights reserved.
+
+### Asana Task Management & Synchronization
+
+- **Dedicated Asana Board:** https://app.asana.com/1/1200830185862869/project/1220077989069255/list/1220078193642132 (Project GID: `1220077989069255`)
+- **Workspace:** Personal Projects (`1200830185862869`)
+- **Single Source of Truth:** Antigravity must read the project-specific Asana mapping from this documentation before creating or modifying tasks. Do not create tasks in another project's board.
+- **Automatic Work Item Recording:** Every new development task, bug, feature, improvement, investigation, or pending action identified during Antigravity sessions must be recorded in this dedicated board.
+- **Duplicate Prevention:** Before creating any new task, Antigravity must query existing tasks in project `1220077989069255` to verify that no matching task already exists.
+- **Local Context Tracking:** The created task GID, title, status, and permalink must be maintained locally in `ASANA_TASKS.md`.
+- **Task Lifecycle Updates:** When updating or completing work, update the corresponding Asana task. Never mark a task completed unless implementation and verification (build, test, or hardware) have genuinely succeeded.
+- **Fail-Safe Offline Operation:** If Asana API access is unavailable or permissions are restricted, continue safe local work, clearly report the synchronization status, and update Asana when access is restored.
+
+## Central Platform References
+- **Notion Master Page:** https://app.notion.com/p/DIY-Home-Projects-4078643627db800890a8e03ff8e66348
+- **Dedicated Project Notion Page:** https://app.notion.com/p/4-MIFID_PocketMonitor-40a8643627db807fa074f3547f0f74e0?source=copy_link
+- **Dedicated Asana Board:** https://app.asana.com/1/1200830185862869/project/1220077989069255/list/1220078193642132
+- **Asana Notes:** https://app.asana.com/1/1200830185862869/project/1220077989069255/note/1220078193642138
+- **Asana Files:** https://app.asana.com/1/1200830185862869/project/1220077989069255/files/1220078193642139
+- **GitHub Repository:** https://github.com/Chidambaramvalathappan/MIFID_Pocket_Monitor.git
+- **OneDrive Technical Documentation:** https://1drv.ms/w/c/e35b2247afc5684f/IQD6eRZjEwBNQoUKLOAsGwx_AXKDUzDTqFojVG7wpcGHjRE?e=85Q1qY
+- **Google Drive Storage:** https://drive.google.com/drive/folders/1T0W9qO_hZ9YF3aC2_ZfLp9nN8m4_kX1_

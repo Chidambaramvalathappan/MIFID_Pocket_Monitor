@@ -226,7 +226,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginRight="3dp"
+                android:layout_marginRight="2dp"
                 android:text="DATA"
                 android:textColor="@color/ow_accent"
                 android:textSize="8sp"
@@ -235,11 +235,12 @@
 
             <TextView
                 android:id="@+id/tv_box_data_traffic"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:text="DL 1.5MB  UL 7.0MB"
+                android:text="D:1.5M U:7.0M"
                 android:textColor="@color/ow_text_primary"
                 android:textSize="7sp"
                 android:typeface="monospace" />
